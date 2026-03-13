@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Core pages -->
+  <url><loc>https://exampreppro.in/</loc><priority>1.0</priority><changefreq>daily</changefreq></url>
+  <url><loc>https://exampreppro.in/quiz.html</loc><priority>0.9</priority><changefreq>daily</changefreq></url>
+  <url><loc>https://exampreppro.in/mocktest.html</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://exampreppro.in/study.html</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://exampreppro.in/leaderboard.html</loc><priority>0.7</priority><changefreq>daily</changefreq></url>
+
+  <!-- Exam pages -->
+  <url><loc>https://exampreppro.in/exam.html?slug=upsc</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://exampreppro.in/exam.html?slug=ssc-cgl</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://exampreppro.in/exam.html?slug=ibps-po</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://exampreppro.in/exam.html?slug=sbi-po</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://exampreppro.in/exam.html?slug=rrb-ntpc</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://exampreppro.in/exam.html?slug=uppsc</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://exampreppro.in/exam.html?slug=ssc-chsl</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://exampreppro.in/exam.html?slug=ibps-clerk</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+
+  <!-- Topic pages -->
+  <url><loc>https://exampreppro.in/topic.html?slug=indian-polity</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://exampreppro.in/topic.html?slug=indian-history</loc><priority>0.9</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://exampreppro.in/topic.html?slug=geography</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://exampreppro.in/topic.html?slug=indian-economy</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://exampreppro.in/topic.html?slug=general-science</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://exampreppro.in/topic.html?slug=current-affairs</loc><priority>0.9</priority><changefreq>daily</changefreq></url>
+  <url><loc>https://exampreppro.in/topic.html?slug=mathematics</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://exampreppro.in/topic.html?slug=reasoning</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://exampreppro.in/topic.html?slug=banking-awareness</loc><priority>0.8</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://exampreppro.in/topic.html?slug=english-language</loc><priority>0.7</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://exampreppro.in/topic.html?slug=computer-awareness</loc><priority>0.7</priority><changefreq>weekly</changefreq></url>
+  <url><loc>https://exampreppro.in/topic.html?slug=sports-gk</loc><priority>0.7</priority><changefreq>weekly</changefreq></url>
+
+</urlset>
